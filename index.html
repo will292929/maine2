@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Results Lookup</title>
+  <meta name="theme-color" content="#0b1220" />
+  <style>
+    :root{--bg:#0b1220;--card:#121a2b;--muted:#9aa7bd;--text:#eaf0ff;--stroke:rgba(255,255,255,.10);--accent:#6ea8ff;}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);}
+    header{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:rgba(11,18,32,.88);border-bottom:1px solid var(--stroke);}
+    .wrap{max-width:1100px;margin:0 auto;padding:14px 14px 22px;}
+    .title{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:6px 0 10px;}
+    .title h1{font-size:18px;margin:0}
+    .title .sub{color:var(--muted);font-size:12px}
+    label{font-size:12px;color:var(--muted);display:block;margin-bottom:6px;}
+    .controls{display:grid;grid-template-columns:1fr;gap:10px;padding-bottom:10px;}
+    @media(min-width:840px){.controls{grid-template-columns:240px 1fr 220px 220px 160px;align-items:end;}}
+    input,select,button{width:100%;min-width:0;border-radius:14px;padding:12px;border:1px solid var(--stroke);background:rgba(18,26,43,.80);color:var(--text);outline:none;font-size:14px}
+    select{appearance:none;-webkit-appearance:none;-moz-appearance:none;padding-right:38px;touch-action:manipulation;}
+    .select-wrap{position:relative;}
+    .select-wrap::after{content:"▾";position:absolute;right:14px;top:50%;transform:translateY(-50%);pointer-events:none;color:rgba(154,167,189,.9);font-size:14px;}
+    button{cursor:pointer;background:linear-gradient(180deg, rgba(110,168,255,.28), rgba(110,168,255,.12));border:1px solid rgba(110,168,255,.35);font-weight:700;}
+    .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;color:var(--muted);font-size:12px;}
+    .pill{display:inline-flex;gap:6px;align-items:center;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--stroke);}
+    main{padding:16px 0 40px;}
+    .list{display:grid;gap:10px;}
+    .card{border-radius:18px;background:rgba(18,26,43,.72);border:1px solid var(--stroke);padding:12px;}
+    .top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;}
+    .h{font-weight:800;font-size:15px;margin:0}
+    .tag{color:var(--muted);font-size:12px;white-space:nowrap;border:1px solid var(--stroke);padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.04);}
+    .row{margin-top:8px;}
+    .k{color:var(--muted);font-size:12px;margin-bottom:4px;}
+    .v{font-size:13px;line-height:1.35;white-space:pre-wrap;}
+    .na{color:rgba(154,167,189,.75);}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="title">
+      <h1>Results Lookup</h1>
+      <div class="sub">Static • filter by county • search across all fields</div>
+    </div>
+
+    <div class="controls">
+      <div>
+        <label for="county">County</label>
+        <div class="select-wrap"><select id="county"></select></div>
+      </div>
+
+      <div>
+        <label for="q">Search</label>
+        <input id="q" type="search" placeholder="town, person, code, status…" />
+      </div>
+
+      <div>
+        <label for="town">Town</label>
+        <div class="select-wrap"><select id="town"></select></div>
+      </div>
+
+      <div>
+        <label for="person">Person</label>
+        <div class="select-wrap"><select id="person"></select></div>
+      </div>
+
+      <div>
+        <label>&nbsp;</label>
+        <button id="shareBtn" type="button">Copy Share Link</button>
+      </div>
+    </div>
+
+    <div class="meta">
+      <div class="pill"><span id="statusText">Loading data…</span></div>
+      <div class="pill"><span id="countPill">0 results</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="list" class="list"></div>
+</main>
+
+<script>
+  // Expected JSON rows:
+  // { "timestamp":"...", "code":"...", "town":"...", "count": 1, "person":"...", "county":"...", "status":"Unknown" }
+
+  const countySel = document.getElementById("county");
+  const townSel = document.getElementById("town");
+  const personSel = document.getElementById("person");
+  const qInput = document.getElementById("q");
+  const listEl = document.getElementById("list");
+  const statusText = document.getElementById("statusText");
+  const countPill = document.getElementById("countPill");
+  const shareBtn = document.getElementById("shareBtn");
+
+  let DATA = [];
+
+  function esc(s){
+    return (s ?? "").toString()
+      .replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;")
+      .replaceAll('"',"&quot;").replaceAll("'","&#039;");
+  }
+  function norm(s){ return (s ?? "").toString().trim().toLowerCase(); }
+
+  function getParams(){
+    const u = new URL(window.location.href);
+    return { county: u.searchParams.get("county") || "", q: u.searchParams.get("q") || "", town: u.searchParams.get("town") || "", person: u.searchParams.get("person") || "" };
+  }
+  function setParams(){
+    const u = new URL(window.location.href);
+    const setOrDel = (k,v) => v ? u.searchParams.set(k,v) : u.searchParams.delete(k);
+    setOrDel("county", countySel.value);
+    setOrDel("town", townSel.value);
+    setOrDel("person", personSel.value);
+    setOrDel("q", qInput.value.trim());
+    history.replaceState({}, "", u.toString());
+  }
+
+  function uniqSorted(values){
+    return Array.from(new Set(values.filter(v => v && v.trim()))).sort((a,b)=>a.localeCompare(b));
+  }
+
+  function buildSelect(selectEl, values, labelAll){
+    const opts = [`<option value="">${esc(labelAll)}</option>`]
+      .concat(values.map(v => `<option value="${esc(v)}">${esc(v)}</option>`));
+    selectEl.innerHTML = opts.join("");
+  }
+
+  function validate(rows){
+    if(!Array.isArray(rows)) throw new Error("data.json must be a JSON array.");
+    if(rows.length === 0) throw new Error("data.json is empty.");
+    const sample = rows[0];
+    const required = ["timestamp","code","town","count","person","county","status"];
+    const missing = required.filter(k => !(k in sample));
+    if(missing.length) throw new Error("data.json missing keys: " + missing.join(", "));
+  }
+
+  function refreshDependentFilters(){
+    // Town/person dropdowns depend on selected county
+    const c = countySel.value;
+    const base = c ? DATA.filter(r => r.county === c) : DATA;
+
+    buildSelect(townSel, uniqSorted(base.map(r => r.town)), "All towns");
+    buildSelect(personSel, uniqSorted(base.map(r => r.person)), "All people");
+  }
+
+  function render(){
+    const c = countySel.value;
+    const t = townSel.value;
+    const p = personSel.value;
+    const q = norm(qInput.value);
+
+    let rows = DATA.slice();
+
+    if(c) rows = rows.filter(r => r.county === c);
+    if(t) rows = rows.filter(r => r.town === t);
+    if(p) rows = rows.filter(r => r.person === p);
+
+    if(q){
+      rows = rows.filter(r => {
+        const blob = norm([r.timestamp, r.code, r.town, r.county, r.person, r.status, r.count].join(" "));
+        return blob.includes(q);
+      });
+    }
+
+    // newest first
+    rows.sort((a,b) => (b.timestamp || "").localeCompare(a.timestamp || ""));
+
+    countPill.textContent = `${rows.length} result${rows.length === 1 ? "" : "s"}`;
+
+    if(rows.length === 0){
+      listEl.innerHTML = `<div class="card"><div class="h">No matches</div><div class="row"><div class="v na">Adjust filters or clear search.</div></div></div>`;
+      setParams();
+      return;
+    }
+
+    const MAX = 500;
+    const shown = rows.slice(0, MAX);
+
+    listEl.innerHTML = shown.map(r => `
+      <div class="card">
+        <div class="top">
+          <div>
+            <div class="h">${esc(r.town)} • ${esc(r.county)}</div>
+            <div class="k">${esc(r.person || "—")}</div>
+          </div>
+          <div class="tag">${esc(r.status || "Unknown")}</div>
+        </div>
+
+        <div class="row">
+          <div class="k">Timestamp</div>
+          <div class="v">${esc(r.timestamp || "")}</div>
+        </div>
+
+        <div class="row">
+          <div class="k">Code</div>
+          <div class="v">${esc(r.code || "")}</div>
+        </div>
+
+        <div class="row">
+          <div class="k">Count</div>
+          <div class="v">${esc(r.count ?? "")}</div>
+        </div>
+      </div>
+    `).join("");
+
+    if(rows.length > MAX){
+      listEl.insertAdjacentHTML("beforeend",
+        `<div class="card"><div class="h">Showing first ${MAX}</div><div class="row"><div class="v na">${rows.length - MAX} more match your filters. Refine search.</div></div></div>`
+      );
+    }
+
+    setParams();
+  }
+
+  async function init(){
+    try{
+      statusText.textContent = "Loading data.json…";
+      const res = await fetch("./data.json", { cache:"no-store" });
+      if(!res.ok) throw new Error(`Failed to load data.json (HTTP ${res.status}).`);
+      const rows = await res.json();
+      validate(rows);
+      DATA = rows;
+
+      statusText.textContent = `Loaded ${DATA.length} rows`;
+
+      buildSelect(countySel, uniqSorted(DATA.map(r => r.county)), "All counties");
+      refreshDependentFilters();
+
+      const params = getParams();
+      if(params.q) qInput.value = params.q;
+      if(params.county) countySel.value = params.county;
+
+      refreshDependentFilters();
+      if(params.town) townSel.value = params.town;
+      if(params.person) personSel.value = params.person;
+
+      render();
+    } catch(err){
+      statusText.textContent = `ERROR: ${err.message}`;
+      console.error(err);
+      listEl.innerHTML = `<div class="card"><div class="h">No data loaded</div><div class="row"><div class="v na">${esc(err.message)}</div></div></div>`;
+    }
+  }
+
+  countySel.addEventListener("change", () => { refreshDependentFilters(); render(); });
+  townSel.addEventListener("change", render);
+  personSel.addEventListener("change", render);
+  qInput.addEventListener("input", () => window.requestAnimationFrame(render));
+
+  shareBtn.addEventListener("click", async () => {
+    const url = window.location.href;
+    try{
+      await navigator.clipboard.writeText(url);
+      shareBtn.textContent = "Copied!";
+      setTimeout(() => shareBtn.textContent = "Copy Share Link", 900);
+    } catch(e){
+      prompt("Copy this link:", url);
+    }
+  });
+
+  init();
+</script>
+</body>
+</html>

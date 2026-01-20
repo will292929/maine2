@@ -1,0 +1,3818 @@
+[
+  {
+    "timestamp": "2026-01-18T23:55:32",
+    "code": "W.L.01.1",
+    "town": "Lisbon",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-18T23:56:00",
+    "code": "W.D.02.1",
+    "town": "Durham",
+    "count": 13,
+    "person": "William Austin",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-18T23:56:18",
+    "code": "W.W.03.1",
+    "town": "Wales",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-18T23:56:36",
+    "code": "W.G.04.1",
+    "town": "Greene",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-18T23:57:08",
+    "code": "D.L.01.1",
+    "town": "Lewiston",
+    "count": 6,
+    "person": "Davey Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-18T23:57:38",
+    "code": "M.L.01.1",
+    "town": "Lewiston",
+    "count": 1,
+    "person": "Michelle Wheeler",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-18T23:57:58",
+    "code": "D.L.01.2",
+    "town": "Lewiston",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-18T23:58:30",
+    "code": "V.L.01.1",
+    "town": "Lewiston",
+    "count": 2,
+    "person": "Vern Maxfield",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-18T23:58:56",
+    "code": "M.A.02.1",
+    "town": "Auburn",
+    "count": 3,
+    "person": "Michelle Wheeler",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:00:46",
+    "code": "R.A.01.1",
+    "town": "Auburn",
+    "count": 21,
+    "person": "Robert Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:01:23",
+    "code": "M.M.03.1",
+    "town": "Mechanic Falls",
+    "count": 3,
+    "person": "Michelle Wheeler",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:01:54",
+    "code": "E.M.01.1",
+    "town": "Mechanic Falls",
+    "count": 1,
+    "person": "Emily Ellis",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:02:14",
+    "code": "V.P.02.1",
+    "town": "Poland",
+    "count": 1,
+    "person": "Vern Maxfield",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:02:36",
+    "code": "D.P.02.1",
+    "town": "Poland",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:02:47",
+    "code": "D.G.03.1",
+    "town": "Greene",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:02:55",
+    "code": "D.G.03.2",
+    "town": "Greene",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:03:05",
+    "code": "D.G.03.3",
+    "town": "Greene",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:03:27",
+    "code": "D.G.03.4",
+    "town": "Greene",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:03:43",
+    "code": "R.T.02.1",
+    "town": "Turner",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:04:03",
+    "code": "D.T.04.1",
+    "town": "Turner",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:04:18",
+    "code": "E.T.01.1",
+    "town": "Turner",
+    "count": 2,
+    "person": "Emily Ellis",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:04:34",
+    "code": "R.W.03.1",
+    "town": "Wales",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:05:01",
+    "code": "R.P.04.1",
+    "town": "Pownal",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:05:18",
+    "code": "R.D.05.1",
+    "town": "Durham",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:05:25",
+    "code": "R.D.05.2",
+    "town": "Durham",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:05:48",
+    "code": "R.L.06.1",
+    "town": "Lisbon Falls",
+    "count": 4,
+    "person": "Robert Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:06:03",
+    "code": "R.L.07.1",
+    "town": "Leeds",
+    "count": 3,
+    "person": "Robert Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:06:35",
+    "code": "D.S.05.1",
+    "town": "Sabattus",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:06:54",
+    "code": "D.S.05.2",
+    "town": "Sabattus",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:07:11",
+    "code": "D.M.06.1",
+    "town": "Monmouth",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:07:23",
+    "code": "D.L.07.1",
+    "town": "Lisbon",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Androscoggin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:10:23",
+    "code": "D.L.08.1",
+    "town": "Levant",
+    "count": 5,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:10:36",
+    "code": "D.L.09.1",
+    "town": "Lincoln",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:10:57",
+    "code": "D.H.10.1",
+    "town": "Hampden",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:11:26",
+    "code": "D.H.11.1",
+    "town": "Hermon",
+    "count": 24,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:11:37",
+    "code": "D.H.11.2",
+    "town": "Hermon",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:11:50",
+    "code": "D.H.11.3",
+    "town": "Hermon",
+    "count": 8,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:12:46",
+    "code": "D.N.12.1",
+    "town": "Newburgh",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:13:03",
+    "code": "D.C.13.1",
+    "town": "Carmel",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:13:11",
+    "code": "D.O.14.1",
+    "town": "Orrington",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:13:23",
+    "code": "D.O.14.2",
+    "town": "Orrington",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:13:32",
+    "code": "D.O.15.1",
+    "town": "Orono",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:13:58",
+    "code": "D.V.16.1",
+    "town": "Veazie",
+    "count": 6,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:14:26",
+    "code": "D.G.17.1",
+    "town": "Garland",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:14:37",
+    "code": "D.H.18.1",
+    "town": "Hudson",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:14:53",
+    "code": "D.H.19.1",
+    "town": "Holden",
+    "count": 6,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:15:15",
+    "code": "D.K.20.1",
+    "town": "Kenduskeag",
+    "count": 3,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:15:28",
+    "code": "D.G.21.1",
+    "town": "Glenburn",
+    "count": 7,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:15:41",
+    "code": "D.G.21.2",
+    "town": "Glenburn",
+    "count": 16,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:16:07",
+    "code": "D.N.22.1",
+    "town": "Newport",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:16:48",
+    "code": "R.L.08.1",
+    "town": "Levant",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:17:15",
+    "code": "R.B.09.1",
+    "town": "Brewer",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:17:32",
+    "code": "R.D.10.1",
+    "town": "Dexter",
+    "count": 6,
+    "person": "Robert Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:17:49",
+    "code": "R.H.11.1",
+    "town": "Hermon",
+    "count": 4,
+    "person": "Robert Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:18:35",
+    "code": "R.C.12.1",
+    "town": "Charleston",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:19:26",
+    "code": "R.N.13.1",
+    "town": "Newport",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:19:59",
+    "code": "W.B.05.1",
+    "town": "Brewer",
+    "count": 6,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:20:12",
+    "code": "W.H.06.1",
+    "town": "Hampden",
+    "count": 5,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:20:24",
+    "code": "W.H.07.1",
+    "town": "Hermon",
+    "count": 13,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:20:34",
+    "code": "W.H.07.2",
+    "town": "Hermon",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:20:52",
+    "code": "W.N.08.1",
+    "town": "Newburgh",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:21:00",
+    "code": "W.N.08.2",
+    "town": "Newburgh",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:21:15",
+    "code": "W.B.09.1",
+    "town": "Bradley",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:21:22",
+    "code": "W.C.10.1",
+    "town": "Carmel",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:21:33",
+    "code": "W.O.11.1",
+    "town": "Orrington",
+    "count": 3,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:21:42",
+    "code": "W.O.12.1",
+    "town": "Orono",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:21:57",
+    "code": "W.O.12.2",
+    "town": "Orono",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:22:15",
+    "code": "W.V.13.1",
+    "town": "Veazie",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:22:23",
+    "code": "W.E.14.1",
+    "town": "Etna",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:22:35",
+    "code": "W.D.15.1",
+    "town": "Dixmont",
+    "count": 3,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:22:45",
+    "code": "W.B.16.1",
+    "town": "Bangor",
+    "count": 8,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:22:52",
+    "code": "W.B.16.2",
+    "town": "Bangor",
+    "count": 3,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:23:03",
+    "code": "W.H.17.1",
+    "town": "Hudson",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:23:15",
+    "code": "W.H.18.1",
+    "town": "Holden",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:23:45",
+    "code": "W.G.19.1",
+    "town": "Glenburn",
+    "count": 7,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:24:07",
+    "code": "W.W.20.1",
+    "town": "Whitefield",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:25:55",
+    "code": "R.S.14.1",
+    "town": "Sanford/Springdale",
+    "count": 6,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:26:12",
+    "code": "R.W.15.1",
+    "town": "Wells",
+    "count": 7,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:26:23",
+    "code": "R.E.16.1",
+    "town": "Eliot",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:26:41",
+    "code": "R.K.17.1",
+    "town": "Kennebunk",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:27:09",
+    "code": "R.S.18.1",
+    "town": "South Berwick",
+    "count": 3,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:27:21",
+    "code": "R.B.19.1",
+    "town": "Berwick",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:27:36",
+    "code": "R.L.20.1",
+    "town": "Limington",
+    "count": 4,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:27:43",
+    "code": "R.H.21.1",
+    "town": "Hollis",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:27:55",
+    "code": "R.A.22.1",
+    "town": "Acton",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:28:36",
+    "code": "R.L.23.1",
+    "town": "Lyman",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:30:25",
+    "code": "R.C.24.1",
+    "town": "Cornish",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:30:36",
+    "code": "R.B.25.1",
+    "town": "Biddeford",
+    "count": 3,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:31:03",
+    "code": "R.L.26.1",
+    "town": "Lebanon",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:31:33",
+    "code": "D.W.23.1",
+    "town": "Wells",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:32:07",
+    "code": "D.N.24.1",
+    "town": "Newfield",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:32:16",
+    "code": "D.K.25.1",
+    "town": "Kennebunk",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:32:34",
+    "code": "D.K.25.2",
+    "town": "Kennebunk",
+    "count": 3,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:32:51",
+    "code": "D.N.26.1",
+    "town": "North Berwick",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:33:02",
+    "code": "D.N.26.2",
+    "town": "North Berwick",
+    "count": 6,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:33:33",
+    "code": "D.B.27.1",
+    "town": "Berwick",
+    "count": 3,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:33:53",
+    "code": "D.K.28.1",
+    "town": "Kennebunkport",
+    "count": 3,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:34:26",
+    "code": "D.H.29.1",
+    "town": "Hollis",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:34:43",
+    "code": "D.W.30.1",
+    "town": "Waterboro",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:35:00",
+    "code": "D.C.31.1",
+    "town": "Cornish",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:35:24",
+    "code": "D.O.32.1",
+    "town": "Old Orchard Beach",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:35:41",
+    "code": "D.O.32.2",
+    "town": "Old Orchard Beach",
+    "count": 5,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:35:51",
+    "code": "D.L.33.1",
+    "town": "Lebanon",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:36:01",
+    "code": "D.L.33.2",
+    "town": "Lebanon",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:36:43",
+    "code": "W.W.21.1",
+    "town": "Wells",
+    "count": 1,
+    "person": "William Austin",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:36:49",
+    "code": "W.W.21.2",
+    "town": "Wells",
+    "count": 1,
+    "person": "William Austin",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:37:01",
+    "code": "W.K.22.1",
+    "town": "Kittery",
+    "count": 8,
+    "person": "William Austin",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:37:17",
+    "code": "W.E.23.1",
+    "town": "Eliot",
+    "count": 3,
+    "person": "William Austin",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:37:31",
+    "code": "W.K.24.1",
+    "town": "Kennebunk",
+    "count": 10,
+    "person": "William Austin",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:37:45",
+    "code": "W.S.25.1",
+    "town": "South Berwick",
+    "count": 1,
+    "person": "William Austin",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:38:00",
+    "code": "W.A.26.1",
+    "town": "Arundel",
+    "count": 2,
+    "person": "William Austin",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:38:08",
+    "code": "W.A.27.1",
+    "town": "Alfred",
+    "count": 1,
+    "person": "William Austin",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:38:23",
+    "code": "W.C.28.1",
+    "town": "Cornish",
+    "count": 1,
+    "person": "William Austin",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T00:38:37",
+    "code": "W.L.29.1",
+    "town": "Lebanon",
+    "count": 2,
+    "person": "William Austin",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:52:25",
+    "code": "D.P.34.1",
+    "town": "Palmyra",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:52:49",
+    "code": "D.R.35.1",
+    "town": "Ripley",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:52:57",
+    "code": "D.P.36.1",
+    "town": "Pittsfield",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:53:12",
+    "code": "D.F.37.1",
+    "town": "Fairfield",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:53:26",
+    "code": "D.F.37.2",
+    "town": "Fairfield",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:53:43",
+    "code": "D.F.37.3",
+    "town": "Fairfield",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:54:18",
+    "code": "D.M.38.1",
+    "town": "Madison",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:54:29",
+    "code": "D.S.39.1",
+    "town": "Smithfield",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:54:39",
+    "code": "D.S.40.1",
+    "town": "Solon",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:55:46",
+    "code": "W.P.30.1",
+    "town": "Palmyra",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:55:51",
+    "code": "W.C.31.1",
+    "town": "Cornville",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:56:10",
+    "code": "W.F.32.1",
+    "town": "Fairfield",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:56:23",
+    "code": "W.F.32.2",
+    "town": "Fairfield",
+    "count": 10,
+    "person": "William Austin",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:57:15",
+    "code": "R.P.27.1",
+    "town": "Pittsfield",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:57:56",
+    "code": "R.F.28.1",
+    "town": "Fairfield",
+    "count": 10,
+    "person": "Robert Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:58:13",
+    "code": "R.S.29.1",
+    "town": "Skowhegan",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:58:27",
+    "code": "R.C.30.1",
+    "town": "Canaan",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Somerset",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T10:59:56",
+    "code": "D.C.41.1",
+    "town": "Carthage",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Franklin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:00:25",
+    "code": "D.F.42.1",
+    "town": "Farmington",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Franklin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:00:57",
+    "code": "D.R.43.1",
+    "town": "Rangeley",
+    "count": 3,
+    "person": "Davey Wessels",
+    "county": "Franklin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:01:17",
+    "code": "D.W.44.1",
+    "town": "Wilton",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Franklin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:01:27",
+    "code": "D.W.44.2",
+    "town": "Wilton",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Franklin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:02:04",
+    "code": "R.N.31.1",
+    "town": "New Sharon",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Franklin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:02:30",
+    "code": "R.W.32.1",
+    "town": "Wilton",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Franklin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:04:41",
+    "code": "W.C.33.1",
+    "town": "Chesterville",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Franklin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:04:47",
+    "code": "W.J.34.1",
+    "town": "Jay",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Franklin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:04:53",
+    "code": "W.F.35.1",
+    "town": "Farmington",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Franklin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:05:10",
+    "code": "W.W.36.1",
+    "town": "Wilton",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Franklin",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:06:15",
+    "code": "W.A.37.1",
+    "town": "Addison",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:06:24",
+    "code": "W.W.38.1",
+    "town": "Wesley",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:06:42",
+    "code": "D.W.45.1",
+    "town": "Woodland",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:07:14",
+    "code": "R.A.36.1",
+    "town": "Addison",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:07:31",
+    "code": "W.W.39.1",
+    "town": "Whiting",
+    "count": 5,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:07:45",
+    "code": "W.R.40.1",
+    "town": "Robbinston",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:08:00",
+    "code": "W.M.41.1",
+    "town": "Marshfield",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:08:08",
+    "code": "W.L.42.1",
+    "town": "Lubec",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:08:13",
+    "code": "W.C.43.1",
+    "town": "Cooper",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:08:24",
+    "code": "W.D.44.1",
+    "town": "Deblois",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:08:33",
+    "code": "W.J.45.1",
+    "town": "Jonesboro",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:08:50",
+    "code": "W.J.46.1",
+    "town": "Jonesport",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:09:02",
+    "code": "W.M.47.1",
+    "town": "Machias",
+    "count": 4,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:09:27",
+    "code": "R.E.37.1",
+    "town": "East Machias",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:09:46",
+    "code": "W.E.48.1",
+    "town": "East Machias",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:09:57",
+    "code": "W.C.49.1",
+    "town": "Columbia Falls",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:10:13",
+    "code": "W.C.50.1",
+    "town": "Columbia",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:10:36",
+    "code": "W.C.51.1",
+    "town": "Cherryfield",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:10:59",
+    "code": "R.P.38.1",
+    "town": "Pembroke",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:11:26",
+    "code": "W.P.52.1",
+    "town": "Pembroke",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Washington",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:12:25",
+    "code": "C.L.01.1",
+    "town": "Limington",
+    "count": 1,
+    "person": "Cindy Cummins",
+    "county": "York",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:13:19",
+    "code": "W.B.53.1",
+    "town": "Boothbay Harbor",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:13:29",
+    "code": "W.B.54.1",
+    "town": "Boothbay",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:13:50",
+    "code": "D.W.46.1",
+    "town": "Whitefield",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:14:01",
+    "code": "D.W.46.2",
+    "town": "Whitefield",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:14:13",
+    "code": "D.W.47.1",
+    "town": "Wiscasset",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:14:54",
+    "code": "D.S.48.1",
+    "town": "Somerville",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:15:12",
+    "code": "D.N.49.1",
+    "town": "Newcastle",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:15:29",
+    "code": "R.N.39.1",
+    "town": "Newcastle",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:15:45",
+    "code": "R.S.40.1",
+    "town": "South Bristol",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:15:56",
+    "code": "R.A.41.1",
+    "town": "Alna",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:16:15",
+    "code": "D.J.50.1",
+    "town": "Jefferson",
+    "count": 3,
+    "person": "Davey Wessels",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:16:37",
+    "code": "V.J.03.1",
+    "town": "Jefferson",
+    "count": 1,
+    "person": "Vern Maxfield",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:16:53",
+    "code": "D.J.50.2",
+    "town": "Jefferson",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Lincoln",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:39:05",
+    "code": "R.O.42.1",
+    "town": "Owls Head",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Knox",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:39:28",
+    "code": "R.C.43.1",
+    "town": "Cushing",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Knox",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:40:21",
+    "code": "W.H.55.1",
+    "town": "Hope",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Knox",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:40:55",
+    "code": "D.R.51.1",
+    "town": "Rockland",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Knox",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:41:21",
+    "code": "D.T.52.1",
+    "town": "Thomaston",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Knox",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:42:08",
+    "code": "D.T.52.2",
+    "town": "Thomaston",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Knox",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:42:19",
+    "code": "D.W.53.1",
+    "town": "Washington",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Knox",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:42:27",
+    "code": "D.W.54.1",
+    "town": "Warren",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Knox",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:42:50",
+    "code": "D.W.54.2",
+    "town": "Warren",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Knox",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:43:06",
+    "code": "W.C.56.1",
+    "town": "Camden",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Knox",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:43:31",
+    "code": "D.U.55.1",
+    "town": "Union",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Knox",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:46:11",
+    "code": "R.L.44.1",
+    "town": "Liberty",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:52:19",
+    "code": "R.S.45.1",
+    "town": "Searsport",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:52:31",
+    "code": "R.W.46.1",
+    "town": "Winterport",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:52:57",
+    "code": "D.W.56.1",
+    "town": "Winterport",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:53:42",
+    "code": "R.K.47.1",
+    "town": "Knox",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:55:29",
+    "code": "W.U.57.1",
+    "town": "Unity",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:55:39",
+    "code": "W.P.58.1",
+    "town": "Prospect",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:55:46",
+    "code": "W.J.59.1",
+    "town": "Jackson",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:55:55",
+    "code": "W.B.60.1",
+    "town": "Belfast",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:56:20",
+    "code": "D.S.57.1",
+    "town": "Searsport",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T11:57:55",
+    "code": "D.S.57.2",
+    "town": "Searsport",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:00:04",
+    "code": "D.S.58.1",
+    "town": "Stockton Springs",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:00:20",
+    "code": "D.S.58.2",
+    "town": "Stockton Springs",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:00:35",
+    "code": "D.N.59.1",
+    "town": "Northport",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:00:56",
+    "code": "D.M.60.1",
+    "town": "Morrill",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:01:10",
+    "code": "D.M.61.1",
+    "town": "Monroe",
+    "count": 6,
+    "person": "Davey Wessels",
+    "county": "Waldo",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:02:21",
+    "code": "R.D.48.1",
+    "town": "Dover-Foxcroft",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Piscataquis",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:02:57",
+    "code": "R.G.49.1",
+    "town": "Garland",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Penobscot",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:03:17",
+    "code": "R.G.50.1",
+    "town": "Greenville",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Piscataquis",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:03:51",
+    "code": "W.M.61.1",
+    "town": "Monson",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Piscataquis",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:04:05",
+    "code": "D.M.62.1",
+    "town": "Monson",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Piscataquis",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:04:56",
+    "code": "W.F.62.1",
+    "town": "Fort Fairfield",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Aroostook",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:05:17",
+    "code": "R.P.51.1",
+    "town": "Presque Isle",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Aroostook",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:08:40",
+    "code": "R.T.52.1",
+    "town": "Topsham",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:09:04",
+    "code": "R.B.53.1",
+    "town": "Bowdoin",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:09:23",
+    "code": "R.R.54.1",
+    "town": "Richmond",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:09:35",
+    "code": "R.B.55.1",
+    "town": "Bath",
+    "count": 3,
+    "person": "Robert Wessels",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:10:00",
+    "code": "D.T.63.1",
+    "town": "Topsham",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:10:07",
+    "code": "D.T.63.2",
+    "town": "Topsham",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:10:14",
+    "code": "D.T.63.3",
+    "town": "Topsham",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:10:34",
+    "code": "W.T.63.1",
+    "town": "Topsham",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:10:46",
+    "code": "W.B.64.1",
+    "town": "Bowdoinham",
+    "count": 5,
+    "person": "William Austin",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:11:05",
+    "code": "W.B.65.1",
+    "town": "Bowdoin",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:11:14",
+    "code": "W.B.65.2",
+    "town": "Bowdoin",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:11:55",
+    "code": "D.W.64.1",
+    "town": "Woolwich",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:12:19",
+    "code": "W.W.66.1",
+    "town": "Woolwich",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:12:39",
+    "code": "D.W.64.2",
+    "town": "Woolwich",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:12:56",
+    "code": "D.R.65.1",
+    "town": "Richmond",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:13:11",
+    "code": "D.R.65.2",
+    "town": "Richmond",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:13:38",
+    "code": "W.B.67.1",
+    "town": "Bath",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Sagadahoc",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:15:23",
+    "code": "R.H.56.1",
+    "town": "Hallowell",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:15:45",
+    "code": "D.R.66.1",
+    "town": "Rome",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:16:02",
+    "code": "W.B.68.1",
+    "town": "Benton",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:16:14",
+    "code": "R.B.57.1",
+    "town": "Benton",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:16:27",
+    "code": "R.A.58.1",
+    "town": "Albion",
+    "count": 4,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:16:49",
+    "code": "D.W.67.1",
+    "town": "West Gardiner",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:17:45",
+    "code": "W.G.69.1",
+    "town": "Gardiner",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:17:59",
+    "code": "W.G.69.2",
+    "town": "Gardiner",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:18:36",
+    "code": "R.G.59.1",
+    "town": "Gardiner",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:18:40",
+    "code": "R.G.59.2",
+    "town": "Gardiner",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:19:12",
+    "code": "W.B.70.1",
+    "town": "Belgrade",
+    "count": 15,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:19:49",
+    "code": "R.B.60.1",
+    "town": "Belgrade",
+    "count": 17,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:20:07",
+    "code": "D.B.68.1",
+    "town": "Belgrade",
+    "count": 4,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:20:17",
+    "code": "D.L.69.1",
+    "town": "Litchfield",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:20:26",
+    "code": "D.L.69.2",
+    "town": "Litchfield",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:20:42",
+    "code": "R.L.61.1",
+    "town": "Litchfield",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:21:06",
+    "code": "D.M.70.1",
+    "town": "Mount Vernon",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:21:27",
+    "code": "R.M.62.1",
+    "town": "Mount Vernon",
+    "count": 4,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:21:42",
+    "code": "D.M.70.2",
+    "town": "Mount Vernon",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:21:51",
+    "code": "D.M.70.3",
+    "town": "Mount Vernon",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:21:59",
+    "code": "D.W.71.1",
+    "town": "Winslow",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:22:45",
+    "code": "R.W.63.1",
+    "town": "Winslow",
+    "count": 3,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:22:58",
+    "code": "W.W.71.1",
+    "town": "Winslow",
+    "count": 6,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:23:06",
+    "code": "W.W.71.2",
+    "town": "Winslow",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:23:31",
+    "code": "D.W.71.2",
+    "town": "Winslow",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:23:44",
+    "code": "D.W.71.3",
+    "town": "Winslow",
+    "count": 3,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:24:01",
+    "code": "D.F.72.1",
+    "town": "Farmingdale",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:24:15",
+    "code": "R.F.64.1",
+    "town": "Farmingdale",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:24:29",
+    "code": "R.F.64.2",
+    "town": "Farmingdale",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:24:36",
+    "code": "R.F.64.3",
+    "town": "Farmingdale",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:24:53",
+    "code": "D.F.73.1",
+    "town": "Fayette",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:25:07",
+    "code": "D.F.73.2",
+    "town": "Fayette",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:25:24",
+    "code": "R.F.65.1",
+    "town": "Fayette",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:25:38",
+    "code": "W.M.72.1",
+    "town": "Monmouth",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:25:57",
+    "code": "R.M.66.1",
+    "town": "Monmouth",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:26:15",
+    "code": "D.M.06.2",
+    "town": "Monmouth",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:26:21",
+    "code": "D.M.06.3",
+    "town": "Monmouth",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:26:29",
+    "code": "D.M.06.4",
+    "town": "Monmouth",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:26:48",
+    "code": "R.C.67.1",
+    "town": "China",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:27:04",
+    "code": "D.C.74.1",
+    "town": "China",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:27:12",
+    "code": "D.C.74.2",
+    "town": "China",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:27:23",
+    "code": "D.S.75.1",
+    "town": "Sidney",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:27:35",
+    "code": "R.S.68.1",
+    "town": "Sidney",
+    "count": 6,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:28:02",
+    "code": "D.S.75.2",
+    "town": "Sidney",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:28:06",
+    "code": "D.S.75.3",
+    "town": "Sidney",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:28:10",
+    "code": "D.S.75.4",
+    "town": "Sidney",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:28:25",
+    "code": "W.A.73.1",
+    "town": "Augusta",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:28:31",
+    "code": "W.A.73.2",
+    "town": "Augusta",
+    "count": 3,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:28:49",
+    "code": "D.A.76.1",
+    "town": "Augusta",
+    "count": 4,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:29:03",
+    "code": "D.A.76.2",
+    "town": "Augusta",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:29:13",
+    "code": "D.A.76.3",
+    "town": "Augusta",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:29:25",
+    "code": "R.A.69.1",
+    "town": "Augusta",
+    "count": 9,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:29:43",
+    "code": "R.A.69.2",
+    "town": "Augusta",
+    "count": 7,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:29:53",
+    "code": "D.W.77.1",
+    "town": "Windsor",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:30:06",
+    "code": "R.W.70.1",
+    "town": "Windsor",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:30:34",
+    "code": "W.W.74.1",
+    "town": "Windsor",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:30:56",
+    "code": "D.W.77.2",
+    "town": "Windsor",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:31:06",
+    "code": "D.W.77.3",
+    "town": "Windsor",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:31:20",
+    "code": "D.W.78.1",
+    "town": "Winthrop",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:31:39",
+    "code": "D.W.78.2",
+    "town": "Winthrop",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:31:51",
+    "code": "D.W.78.3",
+    "town": "Winthrop",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:32:06",
+    "code": "R.W.71.1",
+    "town": "Winthrop",
+    "count": 3,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:32:28",
+    "code": "D.W.79.1",
+    "town": "Waterville",
+    "count": 4,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:32:42",
+    "code": "R.W.72.1",
+    "town": "Waterville",
+    "count": 3,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:33:02",
+    "code": "W.W.75.1",
+    "town": "Waterville",
+    "count": 15,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:33:11",
+    "code": "W.W.75.2",
+    "town": "Waterville",
+    "count": 7,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:33:18",
+    "code": "W.W.75.3",
+    "town": "Waterville",
+    "count": 3,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:33:34",
+    "code": "D.W.79.2",
+    "town": "Waterville",
+    "count": 3,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:34:00",
+    "code": "R.C.73.1",
+    "town": "Chelsea",
+    "count": 5,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:34:15",
+    "code": "W.C.76.1",
+    "town": "Chelsea",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:34:25",
+    "code": "W.A.77.1",
+    "town": "Albion",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:34:39",
+    "code": "D.O.80.1",
+    "town": "Oakland",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:34:50",
+    "code": "R.O.74.1",
+    "town": "Oakland",
+    "count": 4,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:35:06",
+    "code": "W.R.78.1",
+    "town": "Readfield",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:35:30",
+    "code": "R.R.75.1",
+    "town": "Readfield",
+    "count": 3,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:35:46",
+    "code": "D.W.81.1",
+    "town": "Wayne",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:36:16",
+    "code": "R.V.76.1",
+    "town": "Vasselboro",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:36:33",
+    "code": "W.H.79.1",
+    "town": "Hallowell",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:37:15",
+    "code": "W.N.80.1",
+    "town": "Norridgewock",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:37:30",
+    "code": "D.M.82.1",
+    "town": "Manchester",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:37:42",
+    "code": "D.M.82.2",
+    "town": "Manchester",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Kennebec",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:45:56",
+    "code": "D.O.83.1",
+    "town": "Otisfield",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:46:17",
+    "code": "M.O.04.1",
+    "town": "Otisfield",
+    "count": 7,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:46:47",
+    "code": "D.O.01.1",
+    "town": "Otisfield",
+    "count": 1,
+    "person": "Donald Winckler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:47:04",
+    "code": "V.O.04.1",
+    "town": "Otisfield",
+    "count": 3,
+    "person": "Vern Maxfield",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:47:16",
+    "code": "R.O.77.1",
+    "town": "Otisfield",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:47:32",
+    "code": "D.S.84.1",
+    "town": "South Paris",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:47:49",
+    "code": "J.S.01.1",
+    "town": "South Paris",
+    "count": 2,
+    "person": "Janet Ray",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:48:07",
+    "code": "V.S.05.1",
+    "town": "South Paris",
+    "count": 5,
+    "person": "Vern Maxfield",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:48:19",
+    "code": "V.S.05.2",
+    "town": "South Paris",
+    "count": 2,
+    "person": "Vern Maxfield",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:48:38",
+    "code": "R.S.78.1",
+    "town": "South Paris",
+    "count": 15,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:48:59",
+    "code": "A.S.01.1",
+    "town": "South Paris",
+    "count": 26,
+    "person": "Autumn Stan",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:49:22",
+    "code": "E.S.02.1",
+    "town": "South Paris",
+    "count": 5,
+    "person": "Emily Ellis",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:49:43",
+    "code": "D.S.02.1",
+    "town": "South Paris",
+    "count": 2,
+    "person": "Donald Winckler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:50:04",
+    "code": "M.S.05.1",
+    "town": "South Paris",
+    "count": 35,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:50:34",
+    "code": "W.O.81.1",
+    "town": "Oxford",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:50:55",
+    "code": "R.O.79.1",
+    "town": "Oxford",
+    "count": 7,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:51:14",
+    "code": "D.O.85.1",
+    "town": "Oxford",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:51:27",
+    "code": "D.O.85.2",
+    "town": "Oxford",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:51:42",
+    "code": "V.O.06.1",
+    "town": "Oxford",
+    "count": 3,
+    "person": "Vern Maxfield",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:51:57",
+    "code": "A.O.01.1",
+    "town": "Oxford",
+    "count": 8,
+    "person": "Autumn Stan",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:52:20",
+    "code": "A.O.02.1",
+    "town": "Oxford",
+    "count": 40,
+    "person": "Autumn Stan",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:52:37",
+    "code": "R.O.79.2",
+    "town": "Oxford",
+    "count": 13,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:54:26",
+    "code": "D.O.03.1",
+    "town": "Oxford",
+    "count": 7,
+    "person": "Donald Winckler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:55:38",
+    "code": "M.O.06.1",
+    "town": "Oxford",
+    "count": 34,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:55:50",
+    "code": "M.O.06.2",
+    "town": "Oxford",
+    "count": 5,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:56:07",
+    "code": "R.N.80.1",
+    "town": "Norway",
+    "count": 7,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:56:25",
+    "code": "D.N.86.1",
+    "town": "Norway",
+    "count": 10,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:56:41",
+    "code": "V.N.07.1",
+    "town": "Norway",
+    "count": 4,
+    "person": "Vern Maxfield",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:56:51",
+    "code": "V.N.07.2",
+    "town": "Norway",
+    "count": 3,
+    "person": "Vern Maxfield",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:57:11",
+    "code": "D.N.86.2",
+    "town": "Norway",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:57:28",
+    "code": "E.N.03.1",
+    "town": "Norway",
+    "count": 4,
+    "person": "Emily Ellis",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:57:51",
+    "code": "R.N.80.2",
+    "town": "Norway",
+    "count": 34,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:58:14",
+    "code": "D.N.04.1",
+    "town": "Norway",
+    "count": 4,
+    "person": "Donald Winckler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:58:29",
+    "code": "M.N.07.1",
+    "town": "Norway",
+    "count": 10,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:58:37",
+    "code": "M.N.07.2",
+    "town": "Norway",
+    "count": 1,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:58:55",
+    "code": "R.W.81.1",
+    "town": "West Paris",
+    "count": 9,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:59:09",
+    "code": "D.W.87.1",
+    "town": "West Paris",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:59:22",
+    "code": "D.W.87.2",
+    "town": "West Paris",
+    "count": 3,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:59:31",
+    "code": "D.W.87.3",
+    "town": "West Paris",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T12:59:54",
+    "code": "J.W.02.1",
+    "town": "West Paris",
+    "count": 2,
+    "person": "Janet Ray",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:00:08",
+    "code": "V.W.08.1",
+    "town": "West Paris",
+    "count": 2,
+    "person": "Vern Maxfield",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:00:28",
+    "code": "D.W.01.1",
+    "town": "West Paris",
+    "count": 4,
+    "person": "David Shaw",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:00:46",
+    "code": "M.W.08.1",
+    "town": "West Paris",
+    "count": 8,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:01:05",
+    "code": "D.W.05.1",
+    "town": "West Paris",
+    "count": 2,
+    "person": "Donald Winckler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:01:33",
+    "code": "W.H.82.1",
+    "town": "Hebron",
+    "count": 8,
+    "person": "William Austin",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:04:52",
+    "code": "R.H.82.1",
+    "town": "Hebron",
+    "count": 3,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:41:05",
+    "code": "M.H.09.1",
+    "town": "Hebron",
+    "count": 5,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:41:15",
+    "code": "M.G.10.1",
+    "town": "Greenwood",
+    "count": 2,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:41:44",
+    "code": "V.G.09.1",
+    "town": "Greenwood",
+    "count": 2,
+    "person": "Vern Maxfield",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:42:01",
+    "code": "R.G.83.1",
+    "town": "Greenwood",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:42:17",
+    "code": "W.M.83.1",
+    "town": "Mexico",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:42:32",
+    "code": "D.L.88.1",
+    "town": "Lovell",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:42:50",
+    "code": "W.L.84.1",
+    "town": "Lovell",
+    "count": 2,
+    "person": "William Austin",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:43:04",
+    "code": "V.D.10.1",
+    "town": "Denmark",
+    "count": 1,
+    "person": "Vern Maxfield",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:43:18",
+    "code": "W.D.85.1",
+    "town": "Denmark",
+    "count": 26,
+    "person": "William Austin",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:43:31",
+    "code": "W.D.85.2",
+    "town": "Denmark",
+    "count": 20,
+    "person": "William Austin",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:43:42",
+    "code": "W.R.86.1",
+    "town": "Roxbury",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:43:58",
+    "code": "R.F.84.1",
+    "town": "Fryeburg",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:44:17",
+    "code": "M.S.11.1",
+    "town": "Sumner",
+    "count": 8,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:44:30",
+    "code": "D.S.89.1",
+    "town": "Sumner",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:44:42",
+    "code": "D.R.90.1",
+    "town": "Rumford",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:44:52",
+    "code": "D.W.91.1",
+    "town": "Woodstock",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:45:12",
+    "code": "R.W.85.1",
+    "town": "Woodstock",
+    "count": 7,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:45:40",
+    "code": "M.B.12.1",
+    "town": "Bryant Pond",
+    "count": 3,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:46:11",
+    "code": "R.A.86.1",
+    "town": "Albany Twp",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:46:36",
+    "code": "W.H.87.1",
+    "town": "Hartford",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:46:48",
+    "code": "M.H.13.1",
+    "town": "Hartford",
+    "count": 1,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:47:08",
+    "code": "R.B.87.1",
+    "town": "Bethel",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:47:21",
+    "code": "M.B.14.1",
+    "town": "Bethel",
+    "count": 4,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:47:42",
+    "code": "V.W.11.1",
+    "town": "Waterford",
+    "count": 1,
+    "person": "Vern Maxfield",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:47:57",
+    "code": "M.W.15.1",
+    "town": "Waterford",
+    "count": 2,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:48:09",
+    "code": "M.H.16.1",
+    "town": "Hanover",
+    "count": 1,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:48:35",
+    "code": "M.E.17.1",
+    "town": "E. Andover",
+    "count": 4,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:48:44",
+    "code": "M.B.18.1",
+    "town": "Buckfield",
+    "count": 4,
+    "person": "Michelle Wheeler",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:49:01",
+    "code": "W.D.88.1",
+    "town": "Dixfield",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:49:19",
+    "code": "V.D.12.1",
+    "town": "Dixfield",
+    "count": 1,
+    "person": "Vern Maxfield",
+    "county": "Oxford",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:51:31",
+    "code": "W.A.89.1",
+    "town": "Aurora",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:51:48",
+    "code": "R.B.88.1",
+    "town": "Bucksport",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:52:02",
+    "code": "W.W.90.1",
+    "town": "Winter Harbor",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:52:18",
+    "code": "D.P.92.1",
+    "town": "Penobscot",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:52:33",
+    "code": "W.P.91.1",
+    "town": "Penobscot",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:52:47",
+    "code": "D.G.93.1",
+    "town": "Great Pond",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:52:59",
+    "code": "W.D.92.1",
+    "town": "Dedham",
+    "count": 3,
+    "person": "William Austin",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:53:23",
+    "code": "D.F.94.1",
+    "town": "Franklin",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T13:53:31",
+    "code": "D.F.94.2",
+    "town": "Franklin",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:09:23",
+    "code": "D.H.95.1",
+    "town": "Hancock",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:09:32",
+    "code": "D.M.96.1",
+    "town": "Mariaville",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:09:42",
+    "code": "D.E.97.1",
+    "town": "Ellsworth",
+    "count": 8,
+    "person": "Davey Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:10:49",
+    "code": "W.E.93.1",
+    "town": "Ellsworth",
+    "count": 15,
+    "person": "William Austin",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:11:11",
+    "code": "R.E.89.1",
+    "town": "Ellsworth",
+    "count": 9,
+    "person": "Robert Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:11:32",
+    "code": "D.E.97.2",
+    "town": "Ellsworth",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:12:01",
+    "code": "W.E.93.2",
+    "town": "Ellsworth",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:12:14",
+    "code": "W.G.94.1",
+    "town": "Gouldsboro",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:12:22",
+    "code": "W.G.94.2",
+    "town": "Gouldsboro",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:12:40",
+    "code": "D.L.98.1",
+    "town": "Lamoine",
+    "count": 2,
+    "person": "Davey Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:13:03",
+    "code": "R.L.90.1",
+    "town": "Lamoine",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:13:18",
+    "code": "R.S.91.1",
+    "town": "Surry",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:13:26",
+    "code": "D.S.99.1",
+    "town": "Surry",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:13:39",
+    "code": "W.S.95.1",
+    "town": "Surry",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Hancock",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:19:27",
+    "code": "R.L.92.1",
+    "town": "Long Island",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:19:36",
+    "code": "R.S.93.1",
+    "town": "Sebago",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:19:51",
+    "code": "W.O.96.1",
+    "town": "Orrs Island",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:20:54",
+    "code": "R.Y.94.1",
+    "town": "Yarmouth",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:21:01",
+    "code": "R.F.95.1",
+    "town": "Falmouth",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:21:28",
+    "code": "R.B.96.1",
+    "town": "Baldwin",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:34:52",
+    "code": "R.F.97.1",
+    "town": "Freeport",
+    "count": 2,
+    "person": "Robert Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:35:01",
+    "code": "R.C.98.1",
+    "town": "Cumberland",
+    "count": 1,
+    "person": "Robert Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:35:13",
+    "code": "R.C.98.2",
+    "town": "Cumberland",
+    "count": 3,
+    "person": "Robert Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:35:25",
+    "code": "D.N.100.1",
+    "town": "Naples",
+    "count": 3,
+    "person": "Davey Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:35:43",
+    "code": "W.N.97.1",
+    "town": "Naples",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:35:49",
+    "code": "W.N.97.2",
+    "town": "Naples",
+    "count": 1,
+    "person": "William Austin",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:36:02",
+    "code": "R.N.99.1",
+    "town": "Naples",
+    "count": 3,
+    "person": "Robert Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:36:12",
+    "code": "D.N.100.2",
+    "town": "Naples",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:36:28",
+    "code": "M.N.19.1",
+    "town": "Naples",
+    "count": 2,
+    "person": "Michelle Wheeler",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:36:53",
+    "code": "D.N.101.1",
+    "town": "New Goucester",
+    "count": 1,
+    "person": "Davey Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  },
+  {
+    "timestamp": "2026-01-19T14:37:10",
+    "code": "R.N.100.1",
+    "town": "New Goucester",
+    "count": 8,
+    "person": "Robert Wessels",
+    "county": "Cumberland",
+    "status": "Unknown"
+  }
+]
